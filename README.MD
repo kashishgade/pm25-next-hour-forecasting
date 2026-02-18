@@ -41,19 +41,8 @@ Available at: UCI Machine Learning Repository
 
 ## How to Run
 
-### 1. Clone the repository
-git clone https://github.com/your-username/your-repo-name.git
-
-### 2. Navigate to project directory
-cd your-repo-name
-
-### 3. Create virtual environment (optional but recommended)
-python -m venv .venv
-source .venv/bin/activate   # Linux / Mac
-# .venv\Scripts\activate    # Windows
-
-### 4. Install dependencies
+###  Install dependencies
 pip install -r requirements.txt
 
-### 5. Run Streamlit app
+###  Run Streamlit app
 streamlit run app.py
