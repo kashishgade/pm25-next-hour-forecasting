@@ -1,0 +1,53 @@
+Why use Linear Regression even if ANN/CNN perform slightly better?
+
+Simplicity & Interpretability
+
+LR is a white-box model: coefficients directly tell you how each feature (lag, moving average, weather variable) affects PM2.5.
+
+ANN and CNN are black-boxes — harder to interpret in a policy/regulation context.
+
+In air quality studies, policymakers often care more about why pollution rises than just predicting it.
+
+Computational Efficiency
+
+LR trains in milliseconds even on a laptop.
+
+ANN/CNN require GPUs/longer training, especially if scaled to larger datasets or multiple cities.
+
+For real-time forecasting systems (low-cost IoT devices), LR is practical.
+
+Less Data Hungry
+
+LR works well with limited training data because it doesn’t need to learn complex parameters.
+
+ANN/CNN need large datasets and careful tuning; otherwise, they can overfit.
+
+Stability Across Time
+
+LR’s performance is consistent across years; it won’t swing much with dataset shifts.
+
+ANN/CNN may need retraining more often when pollution dynamics change.
+
+Feature Engineering Power
+
+With good lag/rolling features (as you built), LR can match or nearly match deep models.
+
+Your results (0.948 vs 0.951) show exactly that: the gain is marginal, but LR is simpler.
+
+Reproducibility & Transparency
+
+In scientific or regulatory work, LR results are easy to reproduce and explain.
+
+ANN/CNN often require exact architecture, random seeds, training runs → reproducibility issues.
+
+✍️ How you can phrase it in your paper
+
+Although ANN and CNN achieved slightly higher predictive accuracy, Linear Regression remains highly competitive when combined with domain-driven feature engineering. Its transparency, lower computational cost, and robustness make it an attractive option for real-world deployment, particularly in environmental monitoring and policy contexts where interpretability is critical.
+
+⚡So the point is:
+
+If your goal = maximum accuracy at any cost → ANN/CNN win.
+
+If your goal = explainability, simplicity, speed, reproducibility → LR is often preferred.
+
+Do you want me to add a results discussion section template (like how you’d write it in your paper) that contrasts LR vs ANN vs CNN clearly?
